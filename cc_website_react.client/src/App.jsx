@@ -6,7 +6,7 @@ import { Row, Col, Image } from 'react-bootstrap';
 import { useMeta } from './hooks/useMeta.js';
 
 function App() {
-    useMeta(null, 'Caledonian Clash is a weekly fighting game local in Inverness, running every Monday from 7PM–10PM at 9 High St, Inverness IV1 1HY. All skill levels welcome.');
+    useMeta(null, 'Caledonian Clash is a weekly fighting game local in Inverness, running every Monday from 7PM–10PM at 16 Church Street, Inverness, IV1 1EB. All skill levels welcome.');
 
     return (
         <div className="w-100">
