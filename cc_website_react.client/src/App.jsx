@@ -13,9 +13,9 @@ function App() {
             <Row>
                 <Col>
 
-                    <div className="card-box countdown-container mt-2 d-flex py-2">
+{/*                     <div className="card-box countdown-container mt-2 d-flex py-2">
                         <Countdown targetTime={new Date('2026-09-12T11:00:00')} imgPath="images/nml4_logo.png" />
-                    </div>
+                    </div> */}
 
                     <div className="card-box mt-2">
                         <p>Caledonian Clash is a weekly fighting game local that has been running since April 17th 2023. Every Monday night running from 7PM - 10PM. We normally run a fighting game bracket followed by friendly games after.</p>
@@ -30,10 +30,10 @@ function App() {
                     <Row className="align-items-stretch">
                         <Col xl className="d-flex flex-column">
                             <div className="home-image-wrapper card-box mt-2">
-                                <Image className="home-image" src={`${import.meta.env.BASE_URL}images/caledonian_exterior.jpg`} fluid />
+                                <Image className="home-image" src={`${import.meta.env.BASE_URL}images/lauders.jpg`} fluid />
                             </div>
                             <div className="card-box mt-2 justify-content-center">
-                                <p className="text-center mb-0">9 High St, Inverness IV1 1HY</p>
+                                <p className="text-center mb-0">16 Church Street, Inverness, IV1 1EB</p>
                             </div>
                         </Col>
                         <Col xl className="d-flex flex-column">
